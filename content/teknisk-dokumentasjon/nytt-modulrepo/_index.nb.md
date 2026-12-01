@@ -15,11 +15,13 @@ Veiledning for å opprette et nytt innholdsrepo og montere det i nettstedet som 
 
 Arbeidet gjøres i to repoer: det nye modulrepoet og `samt-bu-docs`. Temaet `hugo-theme-samt-bu` trenger ingen endring (del 3).
 
+**For en ny pilot** gjør programmet `opprett.py` i solution-task-management steg 1–4, 6 og 7–9. I steg 5 gir `rettigheter.py` teamene tilgang, mens avhukingen i org-secreten må gjøres i nettleseren. Se [Nytt delprosjekt: programmene](/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#nytt-delprosjekt-programmene). Stegene under gjelder da for andre modulrepoer, og forklarer hva programmet gjør.
+
 ---
 
 ## Forutsetninger
 
-- Admin i GitHub-organisasjonen `samt-x`, for å opprette repoet og legge inn en secret
+- Medlem av GitHub-organisasjonen `samt-x` for å opprette repoet (den som oppretter, blir admin på det). Avhukingen i org-secreten krever eier.
 - Hugo (0.155.3 extended) og Go installert lokalt, og `gh` innlogget
 
 Navn: `samt-bu-` for publisert innhold (for eksempel `samt-bu-pilot-6`), `team-` for team, `solution-` for dokumentasjon av en løsning.

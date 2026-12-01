@@ -15,11 +15,13 @@ Guide for creating a new content repo and mounting it in the site as a Hugo modu
 
 The work is done in two repos: the new module repo and `samt-bu-docs`. The theme `hugo-theme-samt-bu` needs no change (part 3).
 
+**For a new pilot** the program `opprett.py` in solution-task-management does steps 1–4, 6 and 7–9. In step 5 `rettigheter.py` gives the teams access, while ticking the organisation secret must be done in the browser. See [New sub-project: the programs](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#new-sub-project-the-programs). The steps below then apply to other module repos, and explain what the program does.
+
 ---
 
 ## Prerequisites
 
-- Admin in the GitHub organisation `samt-x`, to create the repo and add a secret
+- Member of the GitHub organisation `samt-x` to create the repo (whoever creates it becomes admin on it). Ticking the organisation secret requires an owner.
 - Hugo (0.155.3 extended) and Go installed locally, and `gh` signed in
 
 Names: `samt-bu-` for published content (for example `samt-bu-pilot-6`), `team-` for teams, `solution-` for documentation of a solution.
